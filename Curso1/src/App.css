@@ -1,0 +1,9 @@
+:root{
+  margin:0;
+  padding: 0;
+}
+h1{
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: rgb(5, 44, 78);
+}
